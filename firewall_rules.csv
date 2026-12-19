@@ -1,0 +1,11 @@
+@uuid;enabled;statetype;state-policy;sequence;action;quick;interfacenot;interface;received-on-not;received-on;direction;ipprotocol;protocol;icmptype;icmp6type;source_net;source_not;source_port;destination_net;destination_not;destination_port;divert-to;gateway;replyto;disablereplyto;log;allowopts;nosync;nopfsync;statetimeout;udp-first;udp-multiple;udp-single;max-src-nodes;max-src-states;max-src-conn;max;max-src-conn-rate;max-src-conn-rates;max-pkt-rate-number;max-pkt-rate-seconds;overload;adaptivestart;adaptiveend;prio;set-prio;set-prio-low;tag;tagged;tcpflags1;tcpflags2;tcpflags_any;categories;sched;tos;shaper1;shaper2;description
+543be883-4d79-4643-8437-8c9c19198788;1;keep;;1;pass;1;0;lan;0;;in;inet;any;;;lan;0;;any;0;;;;;0;0;0;0;0;;;;;;;;;;;;;;;;;;;;;;;0;;;;;;"Default allow LAN to any rule"
+0b670be2-a72a-463c-bad4-97e60c471f5a;1;keep;;11;pass;1;0;lan;0;;in;inet6;any;;;lan;0;;any;0;;;;;0;0;0;0;0;;;;;;;;;;;;;;;;;;;;;;;0;;;;;;"Default allow LAN IPv6 to any rule"
+9d473946-f7bf-4964-a64e-1bea76c4b9ba;1;keep;;111;block;1;0;opt2;0;;in;inet;any;;;any;0;;lan;0;;;;;0;1;0;0;0;;;;;;;;;;;;;;;;;;;;;;;0;;;;;;"Bloqueio dos utilizadores ao OPNsense"
+ae845008-9db2-4b21-a936-bd32aaabb426;1;keep;;211;block;1;0;opt2;0;;in;inet;any;;;any;0;;(self);0;;;;;0;1;0;0;0;;;;;;;;;;;;;;;;;;;;;;;0;;;;;;
+033f5df6-4cb1-4d49-a38c-b6ad0709fd4d;1;keep;;311;pass;1;0;opt2,opt1;0;;in;inet;any;;;opt2,opt1;0;;any;0;;;;;0;1;0;0;0;;;;;;;;;;;;;;;;;;;;;;;0;;;;;;
+a0c0ef7f-e257-40a5-9fe9-52ba410c7ec2;1;keep;;411;pass;1;0;opt2,opt1;0;;in;inet;TCP/UDP;;;opt2,opt1;0;;opt2ip,opt1ip;0;domain;;;;0;0;0;0;0;;;;;;;;;;;;;;;;;;;;;;;0;;;;;;"Allow DNS"
+162d9a08-5d85-43e1-b32d-100986aba05e;1;keep;;511;pass;1;0;opt2,opt1;0;;in;inet;TCP;;;opt2,opt1;0;8000-10000;opt2ip,opt1ip;0;;;;;0;0;0;0;0;;;;;;;;;;;;;;;;;;;;;;;0;;;;;;"Allow Captive Portal"
+b9fc48b8-7932-46fa-a642-d8c6c1d5c235;1;keep;;611;pass;1;0;opt2,opt1;0;;in;inet;any;;;opt2,opt1;0;;any;0;;;;;0;0;0;0;0;;;;;;;;;;;;;;;;;;;;;;;0;;;;;;"allow guest and ethernet network"
+1c2daaf2-19fb-4aa9-97e5-20dd73d54479;1;keep;;711;block;1;0;opt2;0;;in;inet;any;;;opt2;0;;opt1;0;;;;;0;1;0;0;0;;;;;;;;;;;;;;;;;;;;;;;0;;;;;;"Bloqueio da secretaria aos campistas"
+6909e33f-caa7-4a5a-a12e-4bad13ebf514;1;keep;;811;pass;1;0;opt1;0;;in;inet;any;;;opt1ip;0;;192.168.101.2;0;;;;;0;1;0;0;0;;;;;;;;;;;;;;;;;;;;;;;0;;;;;;"Acesso da API aos vouchers"

@@ -37,13 +37,13 @@ There are two ways to configure OPNsense:
 - **Option A:** restore the provided configuration file.
 - **Option B:** configure everything manually (also useful if you have doubts about a setting, or if something is missing from the file).
 
-> **Note:** The configuration file (`conf_opnsense`) is not guaranteed to work as-is, since values such as IPs, ports and interfaces may differ between systems. The same thing applies to the manual configuration.
+> **Note:** The configuration file (`conf_opnsense.xml`) is not guaranteed to work as-is, since values such as IPs, ports and interfaces may differ between systems. The same thing applies to the manual configuration.
 >
 > When configuring manually, remember to click **Apply** at every step. Changes are not active otherwise.
 
 ### Option A: Restore the provided configuration file
 
-Go to **System → Configuration → Backups** and restore the provided `conf_opnsense` file.
+Go to **System → Configuration → Backups** and restore the provided `conf_opnsense.xml` file.
 
 ### Option B: Manual configuration
 
